@@ -223,4 +223,4 @@ const Homepage: React.FC<HomepageProps> = ({ onLogin }) => {
   );
 };
 
-expo
+export default Homepage;

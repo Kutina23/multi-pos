@@ -505,4 +505,4 @@ const SupplierManagement: React.FC = () => {
   );
 };
 
-export default SupplierManagement
+export default SupplierManagement;

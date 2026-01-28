@@ -3037,4 +3037,5 @@ html {
     .cart-item {
         background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(248, 250, 252, 0.85));
         border: 1px solid rgba(229, 231, 235, 0.6);
-    
+    }
+}

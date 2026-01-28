@@ -279,4 +279,4 @@ const OnlineStoreManagement: React.FC = () => {
   );
 };
 
-export default OnlineStoreManage
+export default OnlineStoreManagement;

@@ -671,4 +671,4 @@ const ReturnManagement: React.FC = () => {
   );
 };
 
-export default
+export default ReturnManagement;
